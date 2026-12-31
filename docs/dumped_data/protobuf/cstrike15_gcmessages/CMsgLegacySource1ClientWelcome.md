@@ -1,0 +1,39 @@
+> Agent-readable docs index: /llms.txt. Download /docs.zip to grep all markdown files locally.
+
+---
+title: "CMsgLegacySource1ClientWelcome"
+navbar: dynamic
+asidebar: hide
+---
+# CMsgLegacySource1ClientWelcome
+
+Protobuf message in module `cstrike15_gcmessages`.
+
+## Summary
+
+- Kind: `message`
+- Module: `cstrike15_gcmessages`
+- Parent: `protobuf.MessageWrapper`
+- Inherited fields: `0`
+- Product: Counter-Strike 2
+
+## Inheritance
+
+- [protobuf.MessageWrapper](/cs2/api_reference/networking/protobuf#protobufmessagewrapper) (class)
+
+## Own Fields
+
+| Field | Type | Offset | Bits | Default | Metadata |
+| --- | --- | --- | --- | --- | --- |
+| `version` | [integer](/cs2/api_reference/lua/base#integer)? | - | - | - | - |
+| `game_data` | [string](/cs2/api_reference/lua/base#string)? | - | - | - | - |
+| `outofdate_subscribed_caches` | [CMsgSOCacheSubscribed](/cs2/dumped_data/protobuf/gcsdk_gcmessages/CMsgSOCacheSubscribed)\[\] | - | - | - | - |
+| `uptodate_subscribed_caches` | [CMsgSOCacheSubscriptionCheck](/cs2/dumped_data/protobuf/gcsdk_gcmessages/CMsgSOCacheSubscriptionCheck)\[\] | - | - | - | - |
+| `location` | [CMsgLegacySource1ClientWelcome\_Location](/cs2/dumped_data/protobuf/cstrike15_gcmessages/CMsgLegacySource1ClientWelcome_Location)? | - | - | - | - |
+| `game_data2` | [string](/cs2/api_reference/lua/base#string)? | - | - | - | - |
+| `rtime32_gc_welcome_timestamp` | [integer](/cs2/api_reference/lua/base#integer)? | - | - | - | - |
+| `currency` | [integer](/cs2/api_reference/lua/base#integer)? | - | - | - | - |
+| `balance` | [integer](/cs2/api_reference/lua/base#integer)? | - | - | - | - |
+| `balance_url` | [string](/cs2/api_reference/lua/base#string)? | - | - | - | - |
+| `txn_country_code` | [string](/cs2/api_reference/lua/base#string)? | - | - | - | - |
+

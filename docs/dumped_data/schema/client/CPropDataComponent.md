@@ -1,0 +1,58 @@
+> Agent-readable docs index: /llms.txt. Download /docs.zip to grep all markdown files locally.
+
+---
+title: "CPropDataComponent"
+navbar: dynamic
+asidebar: hide
+---
+# CPropDataComponent
+
+Schema class in module `client`.
+
+## Summary
+
+- Kind: `class`
+- Module: `client`
+- Size: `64 (0x40)`
+- Size bytes: `64`
+- Parent: `CEntityComponent`
+- Inherited fields: `0`
+- Product: Counter-Strike 2
+
+## Inheritance
+
+- [CEntityComponent](/cs2/dumped_data/schema/entity2/CEntityComponent) (class)
+- [value.DeclaredClass](/cs2/api_reference/engine/value#valuedeclaredclass) (class)
+
+## Own Fields
+
+| Field | Type | Offset | Bits | Default | Metadata |
+| --- | --- | --- | --- | --- | --- |
+| `m_flDmgModBullet` | [number](/cs2/api_reference/lua/base#number) | 16 (0x10) | - | - | - |
+| `m_flDmgModClub` | [number](/cs2/api_reference/lua/base#number) | 20 (0x14) | - | - | - |
+| `m_flDmgModExplosive` | [number](/cs2/api_reference/lua/base#number) | 24 (0x18) | - | - | - |
+| `m_flDmgModFire` | [number](/cs2/api_reference/lua/base#number) | 28 (0x1C) | - | - | - |
+| `m_iszPhysicsDamageTableName` | [string](/cs2/api_reference/lua/base#string) | 32 (0x20) | - | - | - |
+| `m_iszBasePropData` | [string](/cs2/api_reference/lua/base#string) | 40 (0x28) | - | - | - |
+| `m_nInteractions` | [number](/cs2/api_reference/lua/base#number) | 48 (0x30) | - | - | - |
+| `m_bSpawnMotionDisabled` | [boolean](/cs2/api_reference/lua/base#boolean) | 52 (0x34) | - | - | - |
+| `m_nDisableTakePhysicsDamageSpawnFlag` | [number](/cs2/api_reference/lua/base#number) | 56 (0x38) | - | - | - |
+| `m_nMotionDisabledSpawnFlag` | [number](/cs2/api_reference/lua/base#number) | 60 (0x3C) | - | - | - |
+
+## Inherited Fields From CEntityComponent
+
+No fields.
+
+## Referenced By
+
+| Name | Field | Module | Relation |
+| --- | --- | --- | --- |
+| [C\_BreakableProp](/cs2/dumped_data/schema/client/C_BreakableProp) | `m_CPropDataComponent` | client | - |
+
+## Also In
+
+| Product | Module | Name | Kind | Status |
+| --- | --- | --- | --- | --- |
+| - | server | [CPropDataComponent](/cs2/dumped_data/schema/server/CPropDataComponent) | class | - |
+| Deadlock | client | [CPropDataComponent](/deadlock/dumped_data/schema/client/CPropDataComponent) | class | differs |
+

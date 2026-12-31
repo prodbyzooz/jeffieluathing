@@ -1,0 +1,42 @@
+> Agent-readable docs index: /llms.txt. Download /docs.zip to grep all markdown files locally.
+
+---
+title: "google_protobuf_OneofDescriptorProto"
+navbar: dynamic
+asidebar: hide
+---
+# google\_protobuf\_OneofDescriptorProto
+
+Protobuf message in module `google_protobuf_descriptor`.
+
+## Summary
+
+- Kind: `message`
+- Module: `google_protobuf_descriptor`
+- Parent: `protobuf.MessageWrapper`
+- Inherited fields: `0`
+- Product: Counter-Strike 2
+
+## Inheritance
+
+- [protobuf.MessageWrapper](/cs2/api_reference/networking/protobuf#protobufmessagewrapper) (class)
+
+## Own Fields
+
+| Field | Type | Offset | Bits | Default | Metadata |
+| --- | --- | --- | --- | --- | --- |
+| `name` | [string](/cs2/api_reference/lua/base#string)? | - | - | - | - |
+| `options` | [google\_protobuf\_OneofOptions](/cs2/dumped_data/protobuf/google_protobuf_descriptor/google_protobuf_OneofOptions)? | - | - | - | - |
+
+## Referenced By
+
+| Name | Field | Module | Relation |
+| --- | --- | --- | --- |
+| [google\_protobuf\_DescriptorProto](/cs2/dumped_data/protobuf/google_protobuf_descriptor/google_protobuf_DescriptorProto) | `oneof_decl` | google\_protobuf\_descriptor | - |
+
+## Also In
+
+| Product | Module | Name | Kind | Status |
+| --- | --- | --- | --- | --- |
+| Deadlock | google\_protobuf\_descriptor | [google\_protobuf\_OneofDescriptorProto](/deadlock/dumped_data/protobuf/google_protobuf_descriptor/google_protobuf_OneofDescriptorProto) | class | differs |
+
